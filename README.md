@@ -51,6 +51,9 @@ The dataset contains patient medical information used to predict heart disease r
 
 ## How to Run
 Clone the repository: git clone https://github.com/menal00/Evaluating-Supervised-Machine-Learning-Models-for-Heart-Disease-Prediction.git
+
 Navigate into the project directory: cd Evaluating-Supervised-Machine-Learning-Models-for-Heart-Disease-Prediction
+
 Install dependencies: pip install -r requirements.txt
+
 Run the Jupyter Notebook: jupyter notebook
